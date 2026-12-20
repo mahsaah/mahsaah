@@ -1,16 +1,43 @@
 ## Hi there 👋
 
-<!--
-**mahsaah/mahsaah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Linux System Administrator passionate about infrastructure automation, system reliability, AI agent integration, and open-source technologies.
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux
+- Ansible
+- Bash
+- Python
+- Docker
+- Kubernetes
+- Zabbix
+- Prometheus
+- Grafana
+- PostgreSQL
+- MySQL
+- Nginx
+- HAProxy
+- Elasticsearch
+- Nexus
+- Model Context Protocol (MCP)
+- AI Agents
+- LLM Integration
+
+---
+
+## 🚀 Areas of Interest
+
+- Infrastructure Automation
+- Containerization & Orchestration
+- Monitoring & Observability
+- High Availability
+- Linux Security & Hardening
+- AI-Powered Infrastructure Automation
+- MCP Server Development & Integration
+- Open Source
+
+---
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/mahsa-ahani/)
